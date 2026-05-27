@@ -46,7 +46,6 @@ function submitForm(event) {
       script:   scriptLabels[script],
       assets:   assetsLabels[assets],
       duration: durationLabels[duration],
-      deadline,
       message
     })
   })
