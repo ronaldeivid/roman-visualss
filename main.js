@@ -102,22 +102,6 @@ document.addEventListener('DOMContentLoaded', function() {
     });
   });
 
-  var daySelect = document.getElementById('deadline-day');
-  for (var d = 1; d <= 31; d++) {
-    var opt = document.createElement('option');
-    opt.value = d < 10 ? '0' + d : '' + d;
-    opt.textContent = d;
-    daySelect.appendChild(opt);
-  }
-
-  var yearSelect = document.getElementById('deadline-year');
-  for (var y = 2026; y <= 2030; y++) {
-    var opt2 = document.createElement('option');
-    opt2.value = y;
-    opt2.textContent = y;
-    yearSelect.appendChild(opt2);
-  }
-
   document.getElementById('privacy').addEventListener('change', function() {
     setErrorPrivacy(false);
   });
