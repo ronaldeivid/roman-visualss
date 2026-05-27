@@ -7,7 +7,6 @@ function submitForm(event) {
   const website  = document.getElementById('website').value.trim();
   const script   = document.getElementById('script').value;
   const assets   = document.getElementById('assets').value;
-  const duration = document.getElementById('duration').value;
   const message  = document.getElementById('message').value.trim();
   const privacy  = document.getElementById('privacy').checked;
 
@@ -21,7 +20,6 @@ function submitForm(event) {
   hayErrores = setError('website',      'err-website',  !website) || hayErrores;
   hayErrores = setError('script',       'err-script',   !script) || hayErrores;
   hayErrores = setError('assets',       'err-assets',   !assets) || hayErrores;
-  hayErrores = setError('duration',     'err-duration', !duration) || hayErrores;
   hayErrores = setError('message',      'err-message',  message.length < 20 || !/[a-zA-Z]/.test(message)) || hayErrores;
   hayErrores = setErrorPrivacy(!privacy) || hayErrores;
 
@@ -33,7 +31,6 @@ function submitForm(event) {
 
   const scriptLabels   = { 'yes': 'Yes, I have one', 'in-progress': 'In progress', 'no': 'Not yet' };
   const assetsLabels   = { 'yes': 'Yes', 'some': 'Some of them', 'no': 'No' };
-  const durationLabels = { 'under30': 'Under 30 seconds', '30to60': '30 – 60 seconds', '1to2min': '1 – 2 minutes', '2to5min': '2 – 5 minutes', 'over5min': 'Over 5 minutes' };
 
   fetch('https://formspree.io/f/xlgzlppp', {
     method: 'POST',
@@ -45,7 +42,6 @@ function submitForm(event) {
       website,
       script:   scriptLabels[script],
       assets:   assetsLabels[assets],
-      duration: durationLabels[duration],
       message
     })
   })
@@ -96,7 +92,7 @@ document.addEventListener('DOMContentLoaded', function() {
     });
   });
 
-  ['script', 'assets', 'duration'].forEach(function(id) {
+  ['script', 'assets'].forEach(function(id) {
     document.getElementById(id).addEventListener('change', function() {
       setError(id, 'err-' + id, false);
     });
