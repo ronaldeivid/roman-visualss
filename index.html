@@ -4,132 +4,231 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Project Request | roman.visualss</title>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="icon" type="image/x-icon" href="FotoempresaIcon.ico">
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-<div class="top-bar">
-  <span class="top-title">ROMAN <span class="grad">VISUALSS</span></span>
-  <p class="top-tagline">
-    <span class="line1">I am the only option</span>
-    <span class="sub-line">for your problem.</span>
-  </p>
-</div>
+<header class="hero-section">
+  <nav class="main-nav" aria-label="Primary navigation">
+    <a class="brand-mark" href="#top" aria-label="roman.visualss home">ROMAN <span class="grad">VISUALSS</span></a>
+    <div class="nav-links">
+      <a href="https://www.behance.net/ronaldmaldonado5" target="_blank">Portfolio</a>
+      <a href="https://www.instagram.com/roman.visualss/" target="_blank">Instagram</a>
+      <a href="#request">Request</a>
+    </div>
+  </nav>
 
-<div class="container">
-
-  <div id="formView">
-    <h1>Request a project</h1>
-
-    <p class="intro">
-      My animation projects start at a base budget of $1300, allowing me to focus on every detail and deliver a creative, high-quality result. If you'd like to see more of my work, feel free to check out my <a href="https://www.behance.net/ronaldmaldonado5" target="_blank">Portfolio</a> or <a href="https://www.instagram.com/roman.visualss/" target="_blank">Instagram</a> for examples.
-    </p>
-
-    <div class="avail">
-      <span class="dot"></span>
-      Availability
+  <div class="hero-grid" id="top">
+    <div class="hero-copy">
+      <p class="eyebrow">Motion design for SaaS, AI platforms and digital brands.</p>
+      <h1 class="hero-title">Your product should feel impossible to ignore.</h1>
+      <p class="hero-text">
+        I turn interfaces, ideas and product stories into clean animation systems designed to sell, explain and make your brand feel premium.
+      </p>
+      <div class="hero-actions">
+        <a class="primary-link" href="#request">Request a project</a>
+        <a class="secondary-link" href="https://www.behance.net/ronaldmaldonado5" target="_blank">See portfolio</a>
+      </div>
     </div>
 
-    <form id="projectForm" onsubmit="submitForm(event)" novalidate>
-
-      <div class="section-title">Contact Information</div>
-
-      <div class="field-row">
-        <div class="field">
-          <label>Name <span class="req">*</span></label>
-          <input type="text" id="name" placeholder="Full name" />
-          <p class="err-msg" id="err-name">Please enter your name.</p>
-        </div>
-        <div class="field">
-          <label>Company name <span class="req">*</span></label>
-          <input type="text" id="company" placeholder="Your company or brand" />
-          <p class="err-msg" id="err-company">Please enter your company name.</p>
-        </div>
-      </div>
-
-      <div class="field-row">
-        <div class="field">
-          <label>Email <span class="req">*</span></label>
-          <input type="email" id="email" placeholder="your@email.com" />
-          <p class="err-msg" id="err-email">Please enter a valid email.</p>
-        </div>
-        <div class="field">
-          <label>Website <span class="req">*</span></label>
-          <input type="url" id="website" placeholder="https://yoursite.com" />
-          <p class="err-msg" id="err-website">Please enter your website.</p>
-        </div>
-      </div>
-
-      <div class="section-title">Project Information</div>
-
-      <div class="field-row">
-        <div class="field">
-          <label for="script">Script / Storyboard? <span class="req">*</span></label>
-          <div class="select-wrap">
-            <select id="script">
-              <option value="" disabled selected>Select an option</option>
-              <option value="yes">Yes, I have one</option>
-              <option value="in-progress">In progress</option>
-              <option value="no">Not yet</option>
-            </select>
+    <div class="hero-visual" aria-label="Motion design preview card">
+      <div class="visual-card">
+        <div class="orb orb-one"></div>
+        <div class="orb orb-two"></div>
+        <div class="mock-window">
+          <div class="window-dots"><span></span><span></span><span></span></div>
+          <div class="timeline-lines">
+            <span></span><span></span><span></span><span></span>
           </div>
-          <p class="err-msg" id="err-script">Please select an option.</p>
+          <div class="motion-chip">UI Animation</div>
         </div>
-        <div class="field">
-          <label for="assets">Do you have assets / wireframes? <span class="req">*</span></label>
-          <div class="select-wrap">
-            <select id="assets">
-              <option value="" disabled selected>Select an option</option>
-              <option value="yes">Yes</option>
-              <option value="some">Some of them</option>
-              <option value="no">No</option>
-            </select>
+        <p class="visual-caption">Launch videos · explainer films · product motion</p>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="proof-strip" aria-label="Project categories">
+    <span>SaaS videos</span>
+    <span>Product launches</span>
+    <span>Explainers</span>
+    <span>UI motion</span>
+    <span>Brand systems</span>
+  </section>
+
+  <section class="section-block intro-block">
+    <p class="section-kicker">Why this exists</p>
+    <h2>Your competition will understand the product. Your audience will feel it.</h2>
+    <p>
+      The request form is only the first step. This page now gives visitors context before they contact you: what you create, how you work, what type of projects fit, and why roman.visualss is a premium choice.
+    </p>
+  </section>
+
+  <section class="services-grid" aria-label="Services">
+    <article class="service-card">
+      <span class="card-number">01</span>
+      <h3>Product story</h3>
+      <p>Clear scripts and visual direction that explain the problem, the product and the transformation.</p>
+    </article>
+    <article class="service-card">
+      <span class="card-number">02</span>
+      <h3>Interface motion</h3>
+      <p>Clean UI animations, transitions and product flows that make software feel premium and simple.</p>
+    </article>
+    <article class="service-card">
+      <span class="card-number">03</span>
+      <h3>Launch visuals</h3>
+      <p>High-impact motion pieces for websites, ads, social campaigns and product announcements.</p>
+    </article>
+  </section>
+
+  <section class="process-section">
+    <div>
+      <p class="section-kicker">Process</p>
+      <h2>Simple process. Strong output.</h2>
+    </div>
+    <div class="process-list">
+      <div><strong>01 · Direction</strong><span>We define the goal, audience, references and tone.</span></div>
+      <div><strong>02 · Design</strong><span>The visual system is built around clarity, hierarchy and emotion.</span></div>
+      <div><strong>03 · Motion</strong><span>The final animation turns the product into a memorable experience.</span></div>
+    </div>
+  </section>
+
+  <section class="request-layout" id="request">
+    <aside class="request-panel">
+      <p class="section-kicker">Project request</p>
+      <h2>Tell me what you want to build.</h2>
+      <p>
+        Projects start at a base budget of <strong>$1300</strong>. I review every request and reply with the best next step for your brand.
+      </p>
+      <div class="mini-stats">
+        <div><strong>48h</strong><span>Response time</span></div>
+        <div><strong>3+</strong><span>Creative stages</span></div>
+        <div><strong>1</strong><span>Premium direction</span></div>
+      </div>
+    </aside>
+
+    <div class="container">
+
+      <div id="formView">
+        <h1>Request a project</h1>
+
+        <p class="intro">
+          My animation projects start at a base budget of $1300, allowing me to focus on every detail and deliver a creative, high-quality result. If you'd like to see more of my work, feel free to check out my <a href="https://www.behance.net/ronaldmaldonado5" target="_blank">Portfolio</a> or <a href="https://www.instagram.com/roman.visualss/" target="_blank">Instagram</a> for examples.
+        </p>
+
+        <div class="avail">
+          <span class="dot"></span>
+          Availability
+        </div>
+
+        <form id="projectForm" onsubmit="submitForm(event)" novalidate>
+
+          <div class="section-title">Contact Information</div>
+
+          <div class="field-row">
+            <div class="field">
+              <label>Name <span class="req">*</span></label>
+              <input type="text" id="name" placeholder="Full name" />
+              <p class="err-msg" id="err-name">Please enter your name.</p>
+            </div>
+            <div class="field">
+              <label>Company name <span class="req">*</span></label>
+              <input type="text" id="company" placeholder="Your company or brand" />
+              <p class="err-msg" id="err-company">Please enter your company name.</p>
+            </div>
           </div>
-          <p class="err-msg" id="err-assets">Please select an option.</p>
-        </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label>Email <span class="req">*</span></label>
+              <input type="email" id="email" placeholder="your@email.com" />
+              <p class="err-msg" id="err-email">Please enter a valid email.</p>
+            </div>
+            <div class="field">
+              <label>Website <span class="req">*</span></label>
+              <input type="url" id="website" placeholder="https://yoursite.com" />
+              <p class="err-msg" id="err-website">Please enter your website.</p>
+            </div>
+          </div>
+
+          <div class="section-title">Project Information</div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="script">Script / Storyboard? <span class="req">*</span></label>
+              <div class="select-wrap">
+                <select id="script">
+                  <option value="" disabled selected>Select an option</option>
+                  <option value="yes">Yes, I have one</option>
+                  <option value="in-progress">In progress</option>
+                  <option value="no">Not yet</option>
+                </select>
+              </div>
+              <p class="err-msg" id="err-script">Please select an option.</p>
+            </div>
+            <div class="field">
+              <label for="assets">Do you have assets / wireframes? <span class="req">*</span></label>
+              <div class="select-wrap">
+                <select id="assets">
+                  <option value="" disabled selected>Select an option</option>
+                  <option value="yes">Yes</option>
+                  <option value="some">Some of them</option>
+                  <option value="no">No</option>
+                </select>
+              </div>
+              <p class="err-msg" id="err-assets">Please select an option.</p>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="message">Tell me about your project <span class="req">*</span></label>
+            <textarea id="message" placeholder="Describe your project: goals, audience, visual references, style..."></textarea>
+            <p class="err-msg" id="err-message">Please describe your project (at least 20 characters).</p>
+          </div>
+
+          <hr />
+
+          <div class="privacy-row">
+            <input type="checkbox" id="privacy" />
+            <label class="privacy-label" for="privacy">
+              I agree to the processing of my data in accordance with the
+              <a href="privacy.html" target="_blank">Privacy Policy</a>.
+              My information will only be used to respond to this request.
+            </label>
+          </div>
+          <p class="err-msg" id="err-privacy">You must accept the privacy policy.</p>
+
+          <button type="submit" class="submit-btn">Submit request</button>
+
+        </form>
       </div>
 
-      <div class="field">
-        <label for="message">Tell me about your project <span class="req">*</span></label>
-        <textarea id="message" placeholder="Describe your project: goals, audience, visual references, style..."></textarea>
-        <p class="err-msg" id="err-message">Please describe your project (at least 20 characters).</p>
+      <div id="successView" class="hidden success">
+        <h1>Thank you</h1>
+        <p>
+          Thank you for submitting your request. I'll carefully review all the details and get back to you within <strong>48 hours</strong> with a response and the next steps.
+        </p>
+        <p>
+          In the meantime, feel free to explore more of my work on
+          <a href="https://www.instagram.com/roman.visualss/" target="_blank">Instagram</a>.
+        </p>
+        <p class="signature">— roman.visualss</p>
       </div>
 
-      <hr />
+    </div>
+  </section>
+</main>
 
-      <div class="privacy-row">
-        <input type="checkbox" id="privacy" />
-        <label class="privacy-label" for="privacy">
-          I agree to the processing of my data in accordance with the
-          <a href="privacy.html" target="_blank">Privacy Policy</a>.
-          My information will only be used to respond to this request.
-        </label>
-      </div>
-      <p class="err-msg" id="err-privacy">You must accept the privacy policy.</p>
-
-      <button type="submit" class="submit-btn">Submit request</button>
-
-    </form>
-  </div>
-
-  <div id="successView" class="hidden success">
-    <h1>Thank you</h1>
-    <p>
-      Thank you for submitting your request. I'll carefully review all the details and get back to you within <strong>48 hours</strong> with a response and the next steps.
-    </p>
-    <p>
-      In the meantime, feel free to explore more of my work on
-      <a href="https://www.instagram.com/roman.visualss/" target="_blank">Instagram</a>.
-    </p>
-    <p class="signature">— roman.visualss</p>
-  </div>
-
-</div>
+<footer class="site-footer">
+  <p>2026 © ROMAN VISUALSS. Some rights reserved.</p>
+  <p>Who said motion design can't make a website feel alive?</p>
+</footer>
 
 <script src="main.js"></script>
 
 </body>
 </html>
- 
